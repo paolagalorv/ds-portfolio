@@ -1,5 +1,5 @@
 # Paola Galindo
-Contact info (placeholder): 123-456-7890      paolagalindo@email
+LinkedIn: www.linkedin.com/in/paolagalindoorvananos
 
 I am a first-year student at Oregon State University, expecting to graduate in 2029, and pursuing a double major in mathematics and data science. I've always loved learning about the world around me and understanding how different systems work, and I'm passionate about using that information to make a positive change in the world. I love the way math and data science give us an insight into how the world works, and I'm excited to learn the skills needed to use those insights and put them to good use. I'm still exploring my options, but I would love to use math and data science in an environmental or medical application to help people around me. I believe this field will have a lot of potential as a prospective career, as well as the potential for creating a real and useful contribution to positive change that will be fulfilling for me to dedicate my work towards.
 
